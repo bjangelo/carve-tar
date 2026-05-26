@@ -1,0 +1,8 @@
+d2ef7b620aeba19138b1c0d3fe09f4da  duplicate-files/a.bin
+04e1b32d36d89f113ac536ad1e39d5cb  duplicate-files/b.bin
+9d19956acf022cf9816f3008bf171a27  duplicate-files/c.bin
+d68923084922f824257045ec5b7ed070  duplicate-files/d.bin
+2af9818936f936a39d16f4c4c65519b2  duplicate-files/a.bin-carve-tar-0
+3852c1547750d7babab8a78136795cdf  duplicate-files/b.bin-carve-tar-0
+e553b20aebaef5000737e779796e3a6b  duplicate-files/c.bin-carve-tar-0
+643ba9a817bc93e0d632fa89362a7522  duplicate-files/d.bin-carve-tar-0

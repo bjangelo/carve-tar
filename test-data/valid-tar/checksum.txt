@@ -1,0 +1,4 @@
+06aa0365bc3bd688dcad5bb7cbbefc0c  valid-tar/a.bin
+98b3173d7f71a124136d062cf467ecfa  valid-tar/b.bin
+50fc209cedb5e964f7e7ee8dc25df0d0  valid-tar/c.bin
+ce3c484ea626745b13da1c63f3953f1d  valid-tar/d.bin
